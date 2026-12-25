@@ -21,6 +21,6 @@ Edit `src/data/portfolio.ts` to update profile details, project descriptions and
 Connect this repository to Vercel. Framework preset: Next.js. Build command: `npm run build`.
 
 ## Notes
-- The profile visual currently uses the public GitHub avatar because the separate portrait image was not available in the repository at implementation time.
+- The profile visual uses the owner-provided portrait at `public/images/atiq-portrait.webp`.
 - Certificate URLs are the exact URLs supplied by the portfolio owner. SoloLearn URLs are used for image previews and direct links; the Forage PDF opens in a new tab.
 - No database, login or user-data collection is used.
