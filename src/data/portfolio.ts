@@ -6,7 +6,7 @@ export const profile = {
   email: "syedatiq4953@gmail.com",
   github: "https://github.com/Syed-Atiq-pro",
   linkedin: "https://www.linkedin.com/in/atiq-syed-159b6b372",
-  avatar: "https://avatars.githubusercontent.com/u/218995673?v=4",
+  avatar: "/images/atiq-portrait.webp",
   intro: "I design and build practical software products — from web experiences and mobile applications to connected IoT systems.",
 };
 
