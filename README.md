@@ -1,36 +1,45 @@
-# 🚀 Syed Atiq — Personal Portfolio
+# Syed Atiq Portfolio
 
-My personal portfolio website showcasing my projects, 
-skills, and journey as a Web Developer & Aspiring Data Scientist.
+**A responsive personal website presenting projects, skills and contact information.**
 
-## 🌐 Live Site
-👉 [https://Syed-Atiq-pro.github.io/portfolio](https://Syed-Atiq-pro.github.io/portfolio)
+![Syed Atiq Portfolio project banner](docs/portfolio-banner.svg)
 
-## 📌 Sections
-- **Hero** — Introduction & quick snapshot
-- **About** — My background & stats
-- **Skills** — Languages, tools & what I'm learning
-- **Projects** — 3 live deployed projects
-- **Contact** — Email, GitHub & LinkedIn
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-D4A900?logo=javascript&logoColor=white)
 
-## 🛠️ Built With
-- HTML5
-- CSS3 (Fully Responsive — Mobile + Tablet + PC)
-- Vanilla JavaScript
-- Google Fonts (Cormorant Garamond + DM Sans)
-- Deployed via GitHub Pages
+## Overview
 
-## 📂 Featured Projects
-| Project | Description | Live |
-|---------|-------------|------|
-| 🔥 Habit Flow | Daily habit tracker with streaks | [Demo](https://Syed-atiq-pro.github.io/Habit-Flow-Ultimate-v2.0) |
-| 💰 WalletX | Finance manager + currency converter | [Demo](https://Syed-atiq-pro.github.io/Wallet-v2.0) |
-| 🎓 Whub | Student attendance & marks tracker | [Demo](https://Syed-atiq-pro.github.io/Whub) |
+This static portfolio introduces Syed Atiq and links to selected web projects. The page includes an about section, skills, project cards and contact links.
 
-## 📫 Connect With Me
-- 📧 syedatiq4953@gmail.com
-- 🔗 [LinkedIn](https://www.linkedin.com/in/atiq-syed-159b6b372)
-- 🐙 [GitHub](https://github.com/Syed-Atiq-pro)
+## Structure
 
----
-⭐ If you like this portfolio, consider giving it a star!
+```mermaid
+flowchart LR
+    H[index.html] --> N[Page navigation]
+    H --> S[About and skills]
+    H --> P[Project cards]
+    H --> C[Contact links]
+```
+
+The HTML file includes its CSS and JavaScript. JavaScript handles the mobile menu and scroll reveal behavior. Google Fonts supplies optional typefaces.
+
+## Run locally
+
+Clone the repository and serve the directory with Python 3.
+
+```bash
+git clone https://github.com/Syed-Atiq-pro/portfolio.git
+cd portfolio
+python -m http.server 8000
+```
+
+Open `http://localhost:8000`. The application is contained in `index.html`. Stop the server with Ctrl+C.
+
+## Updating the site
+
+Edit the sections in `index.html`. Check project links and the mobile navigation in a browser before publishing. The project descriptions and skill list should be kept in sync with the linked repositories.
+
+[Open the GitHub Pages site](https://syed-atiq-pro.github.io/portfolio/).
+
+## Author
+
+[Syed Atiq](https://github.com/Syed-Atiq-pro) · [LinkedIn](https://www.linkedin.com/in/atiq-syed-159b6b372)
